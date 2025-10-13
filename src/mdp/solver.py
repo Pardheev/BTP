@@ -91,7 +91,7 @@ def get_or_generate_brain(policy_path="master_policies.json", classification_pat
     
     # Check if both files exist (Loading logic remains the same)
     if os.path.exists(policy_path) and os.path.exists(classification_path):
-        print("Brain files found! Loading from cache... 🧠")
+        print("Brain files found! Loading from cache...")
         with open(policy_path, 'r') as f:
             master_policies_str_keys = json.load(f)
             master_policies = {eval(k): np.array(v) for k, v in master_policies_str_keys.items()}
@@ -130,8 +130,8 @@ def get_or_generate_brain(policy_path="master_policies.json", classification_pat
 
     # 4a. Define Target Output Ranges (alpha_min/max, beta_min/max)
     # Based on typical MDP applications and the prior hardcoded grid values (1.1 to 3.0 for alpha, 0.1 to 1.5 for beta)
-    ALPHA_RANGE = (1.1, 3.0) 
-    BETA_RANGE = (0.1, 1.5)
+    ALPHA_RANGE = (0.9, 3.0) 
+    BETA_RANGE = (1.1, 1.5)
 
     # 4b. Find Global Min/Max boundaries of the raw scores for normalization
     all_vol_scores = list(volatility_scores.values())
@@ -178,6 +178,6 @@ def get_or_generate_brain(policy_path="master_policies.json", classification_pat
     policies_to_save = {str(key): policy.tolist() for key, policy in master_policies.items()}
     with open(policy_path, 'w') as f:
         json.dump(policies_to_save, f, indent=2)
-        
+
     print("Brain generation and saving complete.")
     return master_policies, param_classifications

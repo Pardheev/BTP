@@ -62,18 +62,18 @@ def generate_user_requests(users, time_step):
     requests_this_step = []
     for user in users:
         if time_step >= user['next_request_time']:
-            num_dqs = random.randint(1, 5)
-            dq_list = sorted(random.sample(range(1, 26), num_dqs)) # DQs from 1 to 25
+            num_dqs = random.randint(2, 15)
+            dq_list = sorted(random.sample(range(1, 50), num_dqs)) # DQs from 1 to 25
             
             # Generate a random ID (e.g., representing a destination or request ID)
-            request_id = random.randint(1000, 9999) 
+            to_id = random.randint(0, 7)
             
             # Request format: [user_id, user_x, user_y, request_id, time_step, dq_list]
             requests_this_step.append([
                 user['id'],
                 round(user['x'], 2),
                 round(user['y'], 2),
-                request_id,  # <-- NEW: Random ID
+                to_id,  # <-- NEW: Random ID
                 time_step,
                 dq_list
             ])

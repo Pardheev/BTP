@@ -1,0 +1,50 @@
+{
+  "ambient_temperature": [
+    "Medium",
+    "High"
+  ],
+  "average_speed": [
+    "Low",
+    "Medium"
+  ],
+  "ebike_availability_count": [
+    "High",
+    "Medium"
+  ],
+  "parking_slot_availability": [
+    "Medium",
+    "Low"
+  ],
+  "pothole_severity_score": [
+    "High",
+    "High"
+  ],
+  "road_closure": [
+    "High",
+    "High"
+  ],
+  "road_segment_length": [
+    "Low",
+    "High"
+  ],
+  "road_shade_coverage": [
+    "Medium",
+    "Medium"
+  ],
+  "road_surface_temperature": [
+    "Low",
+    "Low"
+  ],
+  "road_water_level": [
+    "High",
+    "Medium"
+  ],
+  "shop_footfall_count": [
+    "Low",
+    "Low"
+  ],
+  "traffic_congestion": [
+    "Medium",
+    "Low"
+  ]
+}
