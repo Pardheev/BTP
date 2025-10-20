@@ -4,7 +4,7 @@
 DECISION_RECIPES = {
     "find_shortest_path": {
         "description": "Finds the geographically shortest route.",
-        "parameters": ["road_segment_length", "road_closure"]
+        "parameters": ["list of main locations to go through", ["road_closure at those points"]]
     },
     "find_fastest_path": {
         "description": "Finds the route with the minimum travel time.",
@@ -12,15 +12,15 @@ DECISION_RECIPES = {
     },
     "find_parking": {
         "description": "Finds the nearest available parking slot.",
-        "parameters": ["parking_slot_availability"]
+        "parameters": ["x_cord","y_cord","parking_slot_availability"]
     },
     "find_grocessary_shop": {
         "description": "Finds a nearby grocery shop.",
-        "parameters": ["shop_footfall_count"]
+        "parameters": ["shop_location","open/close"]
     },
     "find_medical_shop": {
         "description": "medicalFinds a nearby  shop..",
-        "parameters": ["shop_footfall_count"]
+        "parameters": ["shop_location","open/close"]
     },
     "safest_road": {
         "description": "Assesses the road .",

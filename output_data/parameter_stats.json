@@ -1,0 +1,74 @@
+{
+    "road_closure": {
+        "mean": 0.011,
+        "std": 0.10430244484191158,
+        "min": 0.0,
+        "max": 1.0,
+        "alpha_volatility": 11011011.02202202,
+        "beta_criticality": 1.0
+    },
+    "parking_slot_availability": {
+        "mean": 0.322,
+        "std": 0.4672429774753174,
+        "min": 0.0,
+        "max": 1.0,
+        "alpha_volatility": 155155155.31031024,
+        "beta_criticality": 1.0
+    },
+    "shop_footfall_count": {
+        "mean": 118.95684424229196,
+        "std": 37.4718283057986,
+        "min": 30.055125611704614,
+        "max": 226.02923296225967,
+        "alpha_volatility": 0.04197068214912567,
+        "beta_criticality": 0.3919482147011101
+    },
+    "accident_data": {
+        "mean": 0.047,
+        "std": 0.21163884331568247,
+        "min": 0.0,
+        "max": 1.0,
+        "alpha_volatility": 46046046.09209208,
+        "beta_criticality": 1.0
+    },
+    "road_water_level": {
+        "mean": 4.876559663404687,
+        "std": 1.0580223240537174,
+        "min": 2.0572079027013035,
+        "max": 7.921548901834724,
+        "alpha_volatility": 0.040344252313700694,
+        "beta_criticality": 0.11728681998266839
+    },
+    "traffic_congestion": {
+        "mean": 56.71921127945943,
+        "std": 12.077956119741295,
+        "min": 28.613550094005138,
+        "max": 86.92406271046114,
+        "alpha_volatility": 0.034244892627155535,
+        "beta_criticality": 0.7288814077057001
+    },
+    "road_segment_length": {
+        "mean": 700.0,
+        "std": 0.0,
+        "min": 700.0,
+        "max": 700.0,
+        "alpha_volatility": 0.0,
+        "beta_criticality": 0.0
+    },
+    "average_speed": {
+        "mean": 49.72724217582047,
+        "std": 21.12779878336553,
+        "min": 15.032980333645293,
+        "max": 120.0,
+        "alpha_volatility": 0.04466131596940021,
+        "beta_criticality": 0.9127566927509104
+    },
+    "pothole_severity_score": {
+        "mean": 5.695721421772176,
+        "std": 2.0038852155529816,
+        "min": 1.466615288485845,
+        "max": 9.852514005490209,
+        "alpha_volatility": 0.03976681456298449,
+        "beta_criticality": 0.9317665241115959
+    }
+}
